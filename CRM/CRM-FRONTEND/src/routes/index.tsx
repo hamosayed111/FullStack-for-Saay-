@@ -1,0 +1,3 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { Dashboard } from "@/components/dashboard";
+export const Route = createFileRoute("/")({ head: () => ({ meta: [{ title: "Dashboard — SAAY Workspace" }, { name: "description", content: "SAAY workspace operations dashboard." }, { property: "og:title", content: "Dashboard — SAAY Workspace" }, { property: "og:description", content: "SAAY workspace operations dashboard." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }), component: Dashboard });

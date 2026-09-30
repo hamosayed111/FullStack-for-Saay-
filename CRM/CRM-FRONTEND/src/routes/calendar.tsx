@@ -1,0 +1,2 @@
+import { createFileRoute } from "@tanstack/react-router"; import { CalendarPage } from "@/components/resource-page";
+export const Route = createFileRoute("/calendar")({ head: () => ({ meta: [{ title: "Calendar — SAAY Workspace" }, { name: "description", content: "View the SAAY workspace calendar." }, { property: "og:title", content: "Calendar — SAAY Workspace" }, { property: "og:description", content: "View the SAAY workspace calendar." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }), component: CalendarPage });

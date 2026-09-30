@@ -1,6 +1,6 @@
 import express from 'express'
 import {registerSchema, loginSchema} from '../Validators/authValidate.js'
-import {registerController , loginController} from '../Controllers/authController.js'
+import {registerController , loginController} from '../controllers/authController.js'
 import {registerSchema, loginSchema} from '../Validators/authValidate.js'
 import {validateRequest} from '../Middleware/validateRequest.js'
 

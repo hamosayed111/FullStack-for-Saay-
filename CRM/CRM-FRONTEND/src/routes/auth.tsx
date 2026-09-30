@@ -1,0 +1,2 @@
+import { createFileRoute } from "@tanstack/react-router"; import { AuthPage } from "@/components/auth-page";
+export const Route=createFileRoute("/auth")({head:()=>({meta:[{title:"Sign in — SAAY Workspace"},{name:"description",content:"Sign in to the SAAY workspace interface."},{property:"og:title",content:"Sign in — SAAY Workspace"},{property:"og:description",content:"Sign in to the SAAY workspace interface."},{property:"og:type",content:"website"},{name:"twitter:card",content:"summary_large_image"}]}),component:AuthPage});
