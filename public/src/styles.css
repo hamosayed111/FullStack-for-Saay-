@@ -1,0 +1,137 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * SAAY design system — derived from the SAAY logo.
+ * Deep pine green + fresh leaf green on a warm oat/cream ground.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-cream: var(--cream);
+  --color-oat: var(--oat);
+  --color-pine: var(--pine);
+  --color-pine-deep: var(--pine-deep);
+  --color-leaf: var(--leaf);
+  --color-leaf-soft: var(--leaf-soft);
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --radius: 1rem;
+
+  /* Brand */
+  --cream: oklch(0.945 0.021 110);
+  --oat: oklch(0.915 0.028 108);
+  --pine: oklch(0.443 0.075 168);
+  --pine-deep: oklch(0.325 0.06 168);
+  --leaf: oklch(0.75 0.155 145);
+  --leaf-soft: oklch(0.86 0.09 145);
+
+  --background: var(--cream);
+  --foreground: oklch(0.28 0.045 168);
+  --card: oklch(0.985 0.012 108);
+  --card-foreground: oklch(0.28 0.045 168);
+  --popover: oklch(0.985 0.012 108);
+  --popover-foreground: oklch(0.28 0.045 168);
+  --primary: var(--pine);
+  --primary-foreground: oklch(0.97 0.015 110);
+  --secondary: var(--oat);
+  --secondary-foreground: var(--pine-deep);
+  --muted: oklch(0.925 0.02 108);
+  --muted-foreground: oklch(0.5 0.03 168);
+  --accent: var(--leaf);
+  --accent-foreground: oklch(0.26 0.05 168);
+  --destructive: oklch(0.55 0.19 27);
+  --destructive-foreground: oklch(0.98 0.01 110);
+  --border: oklch(0.87 0.025 120);
+  --input: oklch(0.87 0.025 120);
+  --ring: var(--leaf);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img {
+    object-fit: cover;
+    object-position: center;
+    border-radius: inherit;
+    /* Force GPU linear filtering to fix aliased edges and pixelated downscaling on huge images */
+    transform: translateZ(0);
+    backface-visibility: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+}
+
+@utility eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Soft rise-in used sparingly on section entrances */
+@utility rise {
+  animation: saay-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes saay-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

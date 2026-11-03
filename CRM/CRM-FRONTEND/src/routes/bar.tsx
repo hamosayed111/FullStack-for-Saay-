@@ -1,0 +1,2 @@
+import { createFileRoute } from "@tanstack/react-router"; import { ResourcePage } from "@/components/resource-page";
+export const Route = createFileRoute("/bar")({ head: () => ({ meta: [{ title: "Bar — SAAY Workspace" }, { name: "description", content: "Monitor SAAY bar service." }, { property: "og:title", content: "Bar — SAAY Workspace" }, { property: "og:description", content: "Monitor SAAY bar service." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }), component: () => <ResourcePage kind="bar" /> });
