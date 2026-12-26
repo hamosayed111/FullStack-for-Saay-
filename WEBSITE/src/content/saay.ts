@@ -47,7 +47,7 @@ export const photos = {
     alt: "Individual workspace designed for quiet focus",
   },
   meeting6: {
-    src: meetingRoomImg, // Task specifies "use the 'meeting room' photo for the meeting room section", so using it for both.
+    src: meetingRoomImg,
     alt: "Meeting room set up for a team session",
   },
   shared: {
@@ -85,8 +85,7 @@ export type Service = {
   name: string;
   capacity: string;
   description: string;
-  /** Editable. Leave as a placeholder until final pricing is confirmed. */
-  price: string;
+  price: string;        // e.g., "150 LE/hour"
   priceNote: string;
   photo: Photo;
   hasPeopleCount: boolean;
@@ -99,7 +98,7 @@ export const services: Service[] = [
     capacity: "Single seat",
     description:
       "An individual workspace designed for quiet focus, providing a private environment without interruptions.",
-    price: "Price on request",
+    price: "80 LE/hour",
     priceNote: "Hourly booking",
     photo: photos.silentRoom,
     hasPeopleCount: false,
@@ -110,7 +109,7 @@ export const services: Service[] = [
     capacity: "Single seat",
     description:
       "A comfortable seat in the shared workspace — for the days you need a proper place to work, without an office.",
-    price: "Price on request",
+    price: "60 LE/hour",
     priceNote: "Hourly or flat rate",
     photo: photos.shared,
     hasPeopleCount: false,
@@ -121,7 +120,7 @@ export const services: Service[] = [
     capacity: "Single seat",
     description:
       "A dedicated shared area offered by SAAY for women who prefer a quieter, more private place to work.",
-    price: "Price on request",
+    price: "70 LE/hour",
     priceNote: "Hourly or flat rate",
     photo: photos.quietRoom,
     hasPeopleCount: false,
@@ -132,7 +131,7 @@ export const services: Service[] = [
     capacity: "Up to 8 people",
     description:
       "Room to spread out for team meetings, presentations and workshops, with space to think out loud.",
-    price: "Price on request",
+    price: "400 LE/hour",
     priceNote: "Hourly booking",
     photo: photos.meeting6,
     hasPeopleCount: true,
@@ -143,7 +142,7 @@ export const services: Service[] = [
     capacity: "Up to 15 people",
     description:
       "A larger space ideal for bigger team sessions, strategy meetings, and collaborative workshops.",
-    price: "Price on request",
+    price: "600 LE/hour",
     priceNote: "Hourly booking",
     photo: photos.meeting6,
     hasPeopleCount: true,
@@ -154,7 +153,7 @@ export const services: Service[] = [
     capacity: "20-25 people",
     description:
       "Our largest space, perfect for large groups, mini-conferences, or major team events.",
-    price: "Price on request",
+    price: "900 LE/hour",
     priceNote: "Hourly booking",
     photo: photos.meeting6,
     hasPeopleCount: true,
@@ -171,16 +170,15 @@ export type Plan = {
   featured?: boolean;
 };
 
-/** Placeholder packages — replace names, prices and features when confirmed. */
 export const plans: Plan[] = [
   {
     id: "flex",
     name: "Flex",
     tagline: "For the days you need a desk.",
-    price: "TBC",
+    price: "1,500",
     period: "per month",
     features: [
-      "Shared space access — days per month TBC",
+      "8 days shared space access per month",
       "Coffee corner included",
       "Fridge refreshments at member rates",
       "Book meeting rooms at member rates",
@@ -190,14 +188,14 @@ export const plans: Plan[] = [
     id: "resident",
     name: "Resident",
     tagline: "For people who work here most weeks.",
-    price: "TBC",
+    price: "3,500",
     period: "per month",
     features: [
       "Full-week shared space access",
-      "Monthly meeting room hours included",
+      "10 meeting room hours included per month",
       "Coffee corner included",
       "Priority booking",
-      "Guest passes — number TBC",
+      "2 guest passes per month",
     ],
     featured: true,
   },
@@ -205,11 +203,11 @@ export const plans: Plan[] = [
     id: "team",
     name: "Team",
     tagline: "For small teams that meet often.",
-    price: "TBC",
+    price: "8,000",
     period: "per month",
     features: [
-      "Multiple member seats",
-      "Larger meeting room allowance",
+      "Up to 4 member seats",
+      "20 meeting room hours included",
       "Shared invoicing",
       "Reserved space for team days",
     ],
@@ -224,7 +222,7 @@ export const contact = {
   address: "409 ش رمسيس العباسية, Cairo, Egypt",
   phone: "011 0836 2364",
   email: "saaywith3bqarino@gmail.com",
-  hours: "Opening hours to be confirmed",
+  hours: "Daily 8:00 AM – 10:00 PM",
   socials: [
     { label: "Instagram", href: "https://www.instagram.com/saay.space" },
     { label: "Facebook", href: "#" },
